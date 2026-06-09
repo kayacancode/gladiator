@@ -5,7 +5,7 @@ class Gladiator < Formula
   desc "Transparency-first CLI watchdog for AI agent fleets"
   homepage "https://github.com/kayacancode/gladiator"
   url "https://github.com/kayacancode/gladiator/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "REPLACE_WITH_TARBALL_SHA256"
+  sha256 "7d5e8469ba54ecc59a9bd90bc624f8520cf3ba93b2593884f9b7bbefb458d4d3"
   license "MIT"
   head "https://github.com/kayacancode/gladiator.git", branch: "main"
 
