@@ -1,0 +1,6 @@
+/target
+
+# Private client/personal docs — never publish to the public repo
+/STATEMENT_OF_WORK.md
+/OBJECTIVES.md
+/BUILD_PLAN.md

@@ -1,0 +1,12 @@
+[package]
+name = "gladiator"
+version = "0.1.0"
+edition = "2021"
+description = "Transparency-first CLI watchdog for AI agent fleets"
+
+[[bin]]
+name = "gladiator"
+path = "src/main.rs"
+
+# Zero dependencies on purpose — single static binary, no crate-fetch wall.
+[dependencies]
